@@ -1,0 +1,4 @@
+- [x] Update `src/components/marketing/MarketingHeader.tsx` with responsive mobile menu and improved header spacing.
+- [x] Update `src/components/marketing/LandingSections.tsx` for better responsive layout/typography/card behavior.
+- [x] Validate homepage responsiveness in browser (desktop + narrow viewport behavior).
+- [x] Mark all tasks completed after verification.
